@@ -1,0 +1,39 @@
+<h1>Contact Saver</h1>
+
+<h2>{{ editId ? 'Edit Contact' : 'Add New Contact' }}</h2>
+
+<form (ngSubmit)="saveContact()">
+  <input type="text" name="name" placeholder="Enter Name" [(ngModel)]="contact.name" required />
+  <input type="email" name="email" placeholder="Enter Email" [(ngModel)]="contact.email" required />
+  <input type="text" name="phone" placeholder="Enter Phone Number" [(ngModel)]="contact.phone" required />
+
+  <button type="submit">{{ editId ? 'Update Contact' : 'Add Contact' }}</button>
+  <button type="button" (click)="resetForm()">Clear</button>
+</form>
+
+<hr />
+
+<h2>Saved Contacts</h2>
+
+<table border="1" cellpadding="10">
+  <tr>
+    <th>ID</th>
+    <th>Name</th>
+    <th>Email</th>
+    <th>Phone</th>
+    <th>Actions</th>
+  </tr>
+
+  @for (c of contacts(); track c.id) {
+    <tr>
+      <td>{{ c.id }}</td>
+      <td>{{ c.name }}</td>
+      <td>{{ c.email }}</td>
+      <td>{{ c.phone }}</td>
+      <td>
+        <button (click)="editContact(c)">Edit</button>
+        <button (click)="deleteContact(c.id!)">Delete</button>
+      </td>
+    </tr>
+  }
+</table>

@@ -1,0 +1,8 @@
+node_modules
+.env
+backend/generated
+backend/.claude
+backend/.windsurf
+backend/.agents
+backend/skills-lock.json
+~$*
