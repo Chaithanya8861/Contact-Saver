@@ -219,9 +219,9 @@ Data stays after a page refresh, which confirms it is stored in PostgreSQL and n
 | Feature | Screenshot |
 |---|---|
 | Empty form | ![Empty form](screenshots/app-empty1.png) |
-| Contact added | ![Added](screenshots/app-added1.png) |
+| Contact added | ![Added](screenshots/ap-added1.png) |
 | Contacts list | ![List](screenshots/app-list1.png) |
-| Edit mode | ![Edit](screenshots/app-edit1.png) |
+| Edit mode | ![Edit](screenshots/app-updated1.png) |
 | After update | ![Updated](screenshots/app-updated1.png) |
 | After delete | ![Deleted](screenshots/app-deleted1.png) |
 
